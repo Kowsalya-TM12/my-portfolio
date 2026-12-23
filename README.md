@@ -1,2 +1,1 @@
-# my-portfolio
-My Data Analyst Portfolio 
+# my-portfolio 
